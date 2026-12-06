@@ -1,55 +1,53 @@
-# Municipal Property Tax Calculator
+# 🏠 Municipal Property Tax Calculator
 
-A GUI-based C++ application designed to calculate municipal property tax for residential and commercial properties accurately and quickly.
+### GUI-Based C++ Application | Residential & Commercial Tax Estimation
 
----
-
-## Project Details
-
-- **Project ID:** P56
-- **Project Name:** Municipal Property Tax Calculator
-- **Language:** C++
-- **Interface:** Graphical User Interface (GUI)
-- **Type:** Individual Academic Project
-- **Level:** Intermediate
+A GUI-based desktop application built in C++ to calculate municipal property tax accurately and effortlessly. Designed to simplify tax estimation for both residential and commercial properties while eliminating manual calculation errors.
 
 ---
 
-## Features
+## 🛠️ Tech Stack & Project Badges
 
-- Clean and user-friendly graphical user interface (GUI)
-- Supports both **Residential** and **Commercial** property categories
-- Automatic municipal tax calculation based on entered property details
-- Instant on-screen display of the payable tax amount
-- Reduces manual calculation errors and saves estimation time
-
----
-
-## Working Process
-
-1. Launch the Municipal Property Tax Calculator application.
-2. Enter the required property details in the input fields.
-3. Select the property category (**Residential** or **Commercial**).
-4. Click calculate to process the inputs.
-5. View the final calculated property tax directly on the screen.
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![GUI](https://img.shields.io/badge/INTERFACE-DESKTOP%20GUI-2E8B57?style=for-the-badge)
+![Project ID](https://img.shields.io/badge/PROJECT%20ID-P56-FF6F00?style=for-the-badge)
+![Level](https://img.shields.io/badge/LEVEL-INTERMEDIATE-1E88E5?style=for-the-badge)
+![Type](https://img.shields.io/badge/TYPE-INDIVIDUAL%20PROJECT-6A1B9A?style=for-the-badge)
 
 ---
 
-## Tech Stack
+## 📌 Project Overview & Objectives
 
-- **Language:** C++
-- **Platform:** Desktop GUI
+- **Project ID:** `P56`
+- **Core Purpose:** Make municipal property tax calculation faster, simpler, and error-free through an intuitive graphical interface.
+- **Key Objectives:**
+  - Simplify municipal property tax computation for everyday users.
+  - Eliminate manual calculation errors with automated logic.
+  - Provide a clean, beginner-friendly Graphical User Interface (GUI).
+  - Apply C++ programming concepts to a real-world civic taxation workflow.
 
 ---
 
-## Getting Started
+## ⚙️ Key Features
+
+- **User-Friendly GUI:** Clean and easy-to-navigate graphical interface for smooth data entry.
+- **Multi-Category Support:** Dedicated tax calculation handling for both **Residential** and **Commercial** properties.
+- **Automated Computation:** Instant property tax calculation based on entered property parameters.
+- **Clear Output Display:** Displays the final payable tax amount directly on screen.
+
+---
+
+## 📖 Working Process
+
+1. **Launch Application:** Open the Municipal Property Tax Calculator GUI.
+2. **Enter Property Details:** Fill in the required property specifications in the input fields.
+3. **Select Category:** Choose between **Residential** or **Commercial** property type.
+4. **Process & Calculate:** Trigger the calculation engine to evaluate applicable tax rules.
+5. **View Result:** Review the calculated municipal property tax displayed on the screen.
+
+---
+
+## 🚀 Build & Run
 
 ### Prerequisites
-- A C++ compiler (`g++` / MinGW / MSVC) with the configured GUI framework installed.
-
-### Clone & Run
-```bash
-git clone [https://github.com/khanboy7170-ux/](https://github.com/khanboy7170-ux/)<your-repo-name>.git
-cd <your-repo-name>
-g++ main.cpp -o property_tax_calculator
-./property_tax_calculator
+- A C++ compiler (`g++` /
