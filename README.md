@@ -25,4 +25,36 @@ A C++ Object-Oriented Programming (OOP) application that calculates annual munic
   - `Commercial` (Derived from `Property`): Overrides `calculateTax()` using `tax = area * 5` (`Rs. 5` per sq.ft).
 - **Tax Calculation & Persistence:**
   - Validates that `area > 0` and `choice` is `1` (Residential) or `2` (Commercial).
-  - Prints `Owner`, `Property Area` (`sq.ft`), and `Annual Tax` (`Rs.
+  - Prints `Owner`, `Property Area` (`sq.ft`), and `Annual Tax` (`Rs.`).
+  - Appends `<owner> <area> <tax>` to `tax.txt` using `ofstream` with `ios::app`.
+
+---
+
+## ⚙️ Key Features
+
+- **Abstract Base & Runtime Polymorphism:** Uses a pure virtual function (`calculateTax()`) in `Property` implemented by `Residential` and `Commercial`.
+- **Category-Based Tax Rates:** Applies `area * 2` for residential and `area * 5` for commercial property area (`sq.ft`).
+- **Input Validation:** Handles invalid property area (`area <= 0`) and invalid menu selection (`choice` other than `1` or `2`).
+- **Persistent Record Logging:** Automatically appends calculated entries to `tax.txt` without overwriting previous records.
+
+---
+
+## 📖 Working Process & Sample Run
+
+1. **Select Property Type:** Choose `1` for Residential Property or `2` for Commercial Property.
+2. **Enter Owner Name:** Input a single-token owner name (no spaces, since `cin >> name` is used).
+3. **Enter Property Area:** Provide a positive integer area in square feet (`sq.ft`).
+4. **Compute & Save:** The program calculates annual tax, displays output in the terminal, and appends the record to `tax.txt`.
+
+### Sample Terminal Input & Output
+```text
+MUNICIPAL PROPERTY TAX CALCULATOR
+1. Residential Property
+2. Commercial Property
+Enter choice: 1
+Enter owner name: Imran
+Enter area (sq.ft): 1200
+
+Owner: Imran
+Property Area: 1200 sq.ft
+Annual Tax: Rs. 2400
