@@ -16,6 +16,18 @@ A C++ Object-Oriented Programming (OOP) application that calculates annual munic
 
 ---
 
+## 🏗️ Architecture & Mind Map
+
+<p align="center">
+  <img src="architecture.png" alt="Municipal Property Tax Calculator Architecture" width="100%" />
+</p>
+
+<p align="center">
+  <img src="mindmap.png" alt="Municipal Property Tax Calculator Mind Map" width="100%" />
+</p>
+
+---
+
 ## 📌 OOP Design & Tax Rules
 
 - **Project ID:** `P56`
@@ -58,3 +70,26 @@ Enter area (sq.ft): 1200
 Owner: Imran
 Property Area: 1200 sq.ft
 Annual Tax: Rs. 2400
+```
+
+---
+
+## 🚀 Compile & Run
+
+### 1. Compile Source
+```bash
+g++ main.cpp -o tax_calculator
+```
+
+### 2. Run Application
+```bash
+./tax_calculator
+```
+
+---
+
+## 📂 Output File (`tax.txt`)
+Each calculation automatically appends a new record line:
+```text
+Imran 1200 2400
+```
